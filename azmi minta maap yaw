@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Maaf Dari Azmi 🥺</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffb6c1, #ffd1dc);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 50px;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      display: inline-block;
+      max-width: 400px;
+      animation: pop 0.8s ease;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    .yes {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    .no {
+      background-color: #ff4d4d;
+      color: white;
+      position: absolute;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes pop {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Maafin Azmi Dong 🥺</h1>
+    <p>
+      Aku tau aku salah... <br>
+      Tapi Azmi cuma manusia biasa 😭<br><br>
+      Jangan marah lama-lama ya... <br>
+      Nanti Azmi kurus karena kepikiran terus 🥲
+    </p>
+
+    <button class="yes" onclick="maaf()">Iya Aku Maafin ❤️</button>
+    <button class="no" onmouseover="lari()">Gamau 😤</button>
+
+    <div class="footer">
+      Dibuat dengan penuh penyesalan oleh Azmi 🫶
+    </div>
+  </div>
+
+<script>
+  function maaf() {
+    alert("YEAYYY! Makasih udah maafin Azmi 😭❤️ Kamu terbaik!");
+  }
+
+  function lari() {
+    const button = document.querySelector('.no');
+    button.style.top = Math.random() * window.innerHeight + "px";
+    button.style.left = Math.random() * window.innerWidth + "px";
+  }
+</script>
+
+</body>
+</html>
